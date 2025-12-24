@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pempek 5001</title>
+
+<style>
+:root{
+  --dark:#2f241c;
+  --brown:#5a3e2b;
+  --cream:#fdf8f2;
+  --accent:#caa46a;
+  --wa:#25D366;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family: Arial, sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+}
+
+/* HEADER */
+header{
+  padding:18px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+header strong{
+  font-size:18px;
+}
+
+header a{
+  background:var(--wa);
+  color:#fff;
+  padding:10px 16px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* HERO */
+.hero{
+  padding:50px 20px;
+  display:grid;
+  gap:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.hero img{
+  width:100%;
+  border-radius:18px;
+  box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.hero h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:16px;
+  color:#555;
+}
+
+.hero .cta{
+  margin-top:20px;
+  display:inline-block;
+  background:var(--brown);
+  color:#fff;
+  padding:14px 26px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* SECTION */
+section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+/* PRODUK */
+.produk{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.card img{
+  width:100%;
+  border-radius:14px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:6px;
+}
+
+/* FOOTER */
+footer{
+  background:var(--dark);
+  color:#fff;
+  padding:30px 20px;
+  text-align:center;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(min-width:768px){
+  .hero{
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <strong>Pempek 5001</strong>
+  <a href="https://wa.me/6287783855488" target="_blank">WhatsApp</a>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Pempek Kenyal, Gurih, Siap Kirim</h1>
+    <p>
+      Pempek 5001 diproduksi higienis, praktis untuk stok di rumah,
+      dan siap dikirim kapan saja.
+    </p>
+    <a class="cta" href="https://wa.me/6287783855488" target="_blank">
+      Pesan Sekarang
+    </a>
+  </div>
+  <img src="img/produk-1.jpg" alt="Pempek 5001">
+</div>
+
+<section>
+  <h2>Produk Kami</h2>
+  <div class="produk">
+    <div class="card">
+      <img src="img/produk-1.jpg" alt="">
+      <h3>Paket Lengkap</h3>
+      <p>Pempek + cuko khas, siap santap.</p>
+    </div>
+    <div class="card">
+      <img src="img/produk-2.jpg" alt="">
+      <h3>Stok Siap Kirim</h3>
+      <p>Fresh, aman, dan cepat dikirim.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>WhatsApp: +62 877-8385-5488</p>
+  <p>Instagram: @5001pempek</p>
+  <p>Jalan Mahoni No.84</p>
+</footer>
+
+</body>
+</html>
